@@ -28,6 +28,8 @@ const store = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){r
   set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},
   del(k){try{localStorage.removeItem(k)}catch(e){}} };
 
+const menuButton = () => el('button',{textContent:'← Back to menu',onclick:()=>{location.hash='';}});
+
 function route(){
   const a = ACTIVITIES.find(x => '#'+x.id === location.hash);
   app.replaceChildren();
@@ -43,7 +45,7 @@ function route(){
   const go = () => { const name = input.value.trim(); if(!name) return input.focus();
     app.replaceChildren(); play(a, {name, filled:[], right:[], missed:[]}); };
   input.onkeydown = e => { if(e.key==='Enter') go(); };
-  app.append(el('h1',{textContent:a.title}), el('div',{className:'card'},
+  app.append(menuButton(), el('h1',{textContent:a.title}), el('div',{className:'card'},
     el('p',{textContent:'1. Answer a question to unlock a color. 2. Click the color. 3. Click every space with that number.'}),
     input,' ', el('button',{className:'primary',textContent:'Start',onclick:go})));
 }
@@ -149,7 +151,7 @@ function play(a, s){
   const reset = el('button',{textContent:'Start over',onclick:()=>{
     if(reset.textContent==='Start over'){ reset.textContent='Click again to erase your work'; return; }
     store.del('cba:'+a.id); route(); }});
-  app.append(el('h1',{textContent:a.title}), el('p',{textContent:s.name}), fin,
+  app.append(menuButton(), el('h1',{textContent:a.title}), el('p',{textContent:s.name}), fin,
     el('div',{className:'play'},
       el('div',{},el('div',{className:'card'},cv,msg)),
       el('div',{},qbox,pbox,reset)));
