@@ -1,8 +1,8 @@
 # Color by Answer: answer key
 
-## 1. Cozy Stocking
+Each science picture uses the same questions as its holiday twin.
 
-Direct link ending: `#stocking`
+## 1. Cozy Stocking (#stocking) = 1. Microscope (#microscope)
 
 1. (B.8(A)) During meiosis, homologous chromosomes swap segments. What is this called?  
    **Crossing-over** · other choices: Independent assortment; Mutation; Fertilization
@@ -21,9 +21,7 @@ Direct link ending: `#stocking`
 8. (B.10(D)) A flood randomly kills most of a frog population, changing which alleles are common. This is:  
    **Genetic drift** · other choices: Gene flow; Natural selection; Recombination
 
-## 2. Holiday Fireplace
-
-Direct link ending: `#fireplace`
+## 2. Holiday Fireplace (#fireplace) = 2. DNA Helix (#dna)
 
 1. (B.8(A)) A human body cell has 46 chromosomes. How many are in a normal sperm or egg?  
    **23** · other choices: 46; 92; 12
@@ -42,9 +40,7 @@ Direct link ending: `#fireplace`
 8. (B.10(D)) Fish from one lake swim into another during a flood and breed with the fish there. This is:  
    **Gene flow** · other choices: Genetic drift; Mutation; Natural selection
 
-## 3. Starry Night Tree
-
-Direct link ending: `#tree`
+## 3. Starry Night Tree (#tree) = 3. Solar System (#solar)
 
 1. (B.8(A)) How does independent assortment increase variation?  
    **Chromosome pairs line up and separate randomly into gametes** · other choices: Every gamete gets an identical set; It doubles the chromosome number in gametes; It copies only dominant alleles
@@ -63,9 +59,7 @@ Direct link ending: `#tree`
 8. (B.10(D)) What is the original source of new alleles?  
    **Mutation** · other choices: Gene flow; Genetic drift; Natural selection
 
-## 4. Gingerbread House
-
-Direct link ending: `#house`
+## 4. Gingerbread House (#house) = 4. Butterfly (#butterfly)
 
 1. (B.8(A)) Why is it important that meiosis cuts the chromosome number in half?  
    **Fertilization then restores the full number** · other choices: It makes offspring identical to one parent; It lets body cells grow faster; It prevents all mutations
@@ -84,9 +78,7 @@ Direct link ending: `#house`
 8. (B.10(D)) A few birds colonize an island, and their allele frequencies differ from the mainland by chance. This is:  
    **The founder effect** · other choices: Gene flow; Natural selection; Crossing-over
 
-## 5. Snowman
-
-Direct link ending: `#snowman`
+## 5. Snowman (#snowman) = 5. Ammonite Fossil (#fossil)
 
 1. (B.8(A)) Which meiosis event shuffles whole chromosomes into different combinations in gametes?  
    **Independent assortment** · other choices: Crossing-over; DNA replication; Fertilization
@@ -105,9 +97,7 @@ Direct link ending: `#snowman`
 8. (B.10(D)) A hunted elephant seal population shrinks to a few individuals and loses genetic variety. This is:  
    **A bottleneck effect** · other choices: The founder effect; Gene flow; Crossing-over
 
-## 6. Party Penguin
-
-Direct link ending: `#penguin`
+## 6. Party Penguin (#penguin) = 6. Planet Earth (#earth)
 
 1. (B.8(A)) Crossing-over takes place between:  
    **Homologous chromosomes** · other choices: Two different species; A sperm and an egg; Two body cells
@@ -126,9 +116,7 @@ Direct link ending: `#penguin`
 8. (B.10(D)) Which describes genetic recombination?  
    **Existing alleles are arranged in new combinations** · other choices: A brand new allele appears from a DNA change; Alleles move between populations; Alleles are lost by chance
 
-## 7. Hot Cocoa
-
-Direct link ending: `#cocoa`
+## 7. Hot Cocoa (#cocoa) = 7. Growing Plant (#plant)
 
 1. (B.8(A)) Meiosis starts with one diploid cell and usually ends with:  
    **Four genetically different haploid cells** · other choices: Two identical diploid cells; Four identical diploid cells; One haploid cell
@@ -147,9 +135,7 @@ Direct link ending: `#cocoa`
 8. (B.10(D)) Gene flow between two populations usually makes them:  
    **More similar genetically** · other choices: More different genetically; Stop reproducing; Lose all mutations
 
-## 8. Ornaments
-
-Direct link ending: `#ornaments`
+## 8. Ornaments (#ornaments) = 8. Lab Glassware (#flask)
 
 1. (B.8(A)) Which pair of events in sexual reproduction adds variation to offspring?  
    **Crossing-over and random fertilization** · other choices: DNA copying and identical twins; Mitosis and growth; Cell repair and digestion
